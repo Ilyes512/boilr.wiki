@@ -1,5 +1,0 @@
-- [Introduction](Introduction)
-- [Installation](Installation)
-- [Usage](Usage)
-- [Creating Templates](Creating-Templates)
-- [Project Templates](Templates)
