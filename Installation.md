@@ -6,6 +6,13 @@ script, which is also included in every [release](https://github.com/Ilyes512/bo
 You can find the latest binary releases [here](https://github.com/Ilyes512/boilr/releases).
 Grab the one the suits your architecture and operating system and start using it.
 
+## Homebrew (MacOS)
+
+```bash
+brew tap Ilyes512/boilr
+brew install boilr
+```
+
 # Building from Source
 Make sure you have setup a Go >=1.7 development environment and the `GOPATH` environment variable is configured (see [official docs](https://golang.org/doc/code.html#GOPATH) for instructions) and your `PATH` includes `$GOPATH/bin`. 
 
