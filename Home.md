@@ -1,1 +1,5 @@
-Welcome to the boilr wiki!
+- [Introduction](Introduction)
+- [Installation](Installation)
+- [Usage](Usage)
+- [Creating Templates](Creating-Templates)
+- [Project Templates](Templates)
