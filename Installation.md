@@ -10,7 +10,7 @@ Grab the one the suits your architecture and operating system and start using it
 
 ```bash
 brew tap Ilyes512/boilr
-brew install boilr
+brew install Ilyes512/boilr/boilr
 ```
 
 # Building from Source
